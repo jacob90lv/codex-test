@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MDM Operations Brain</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-shell__header">
+      <div>
+        <p class="eyebrow">Local-first Master Data Management</p>
+        <h1>MDM Operations Brain</h1>
+        <p class="subtitle">Explore workflows, systems, rules, evidence, and exceptions from the local knowledge graph.</p>
+      </div>
+      <div id="graph-status" class="status-pill">Loading graph…</div>
+    </header>
+
+    <nav class="tabs" aria-label="MDM Operations Brain sections">
+      <button class="tab active" type="button" data-tab="dashboard">Dashboard</button>
+      <button class="tab" type="button" data-tab="graph">Interactive Graph</button>
+      <button class="tab" type="button" data-tab="ticket">Ticket Analysis</button>
+      <button class="tab" type="button" data-tab="stats">Knowledge Statistics</button>
+    </nav>
+
+    <main>
+      <section id="dashboard" class="tab-panel active">
+        <div id="dashboard-metrics" class="metric-grid"></div>
+        <div class="panel-grid three">
+          <article class="card">
+            <h2>Latest updated</h2>
+            <div id="latest-items" class="stack"></div>
+          </article>
+          <article class="card">
+            <h2>Most connected</h2>
+            <div id="connected-items" class="stack"></div>
+          </article>
+          <article class="card">
+            <h2>Highest evidence</h2>
+            <div id="evidence-items" class="stack"></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="graph" class="tab-panel">
+        <div class="graph-toolbar card compact">
+          <label>
+            Search node label
+            <input id="graph-search" type="search" placeholder="Assignment, Workday, SQL QC…" />
+          </label>
+          <label>
+            Node type
+            <select id="graph-type-filter">
+              <option value="all">All node types</option>
+            </select>
+          </label>
+          <button id="graph-reset" type="button">Reset graph</button>
+        </div>
+        <div class="graph-layout">
+          <section class="card graph-card" aria-label="Interactive graph canvas">
+            <svg id="graph-svg" role="img" aria-label="MDM operations knowledge graph"></svg>
+            <div id="graph-legend" class="legend" aria-label="Node type legend"></div>
+          </section>
+          <aside id="node-panel" class="card side-panel" aria-label="Selected node details">
+            <p class="empty-state">Click a node to view details, connected nodes, and relationship types.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section id="ticket" class="tab-panel">
+        <div class="panel-grid two">
+          <article class="card">
+            <h2>Paste ticket text</h2>
+            <p class="muted">This does not ingest or persist anything. It only compares the text against labels, keywords, systems, rules, and exception signals already present in the graph JSON.</p>
+            <textarea id="ticket-text" placeholder="Paste a ServiceNow ticket, email, note, or analyst summary here…"></textarea>
+            <button id="analyze-ticket" type="button">Analyze ticket</button>
+          </article>
+          <article class="card">
+            <h2>Analysis results</h2>
+            <div id="ticket-results" class="stack">
+              <p class="empty-state">Analysis results will appear here.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="stats" class="tab-panel">
+        <div class="panel-grid two">
+          <article class="card">
+            <h2>Counts by node type</h2>
+            <div id="type-counts" class="bar-list"></div>
+          </article>
+          <article class="card">
+            <h2>Top connected nodes</h2>
+            <div id="top-connected" class="stack"></div>
+          </article>
+          <article class="card">
+            <h2>Low-evidence areas</h2>
+            <div id="low-evidence" class="stack"></div>
+          </article>
+          <article class="card">
+            <h2>Relationship mix</h2>
+            <div id="relationship-counts" class="bar-list"></div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

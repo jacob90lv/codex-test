@@ -1,0 +1,2692 @@
+{
+  "metadata": {
+    "name": "MDM Operations Knowledge Graph",
+    "node_types": [
+      "Evidence",
+      "Exception",
+      "Object",
+      "Person",
+      "Process",
+      "Rule",
+      "Screen",
+      "System",
+      "Workflow"
+    ],
+    "relationship_types": [
+      "BELONGS_TO",
+      "CHANGES",
+      "CONFIRMS",
+      "CONTRADICTS",
+      "CREATED_FROM",
+      "DEPENDS_ON",
+      "EXAMPLE_OF",
+      "EXCEPTION_FOR",
+      "IMPLEMENTS",
+      "RELATED_TO",
+      "SHOWS",
+      "SUPPORTS",
+      "UPDATES",
+      "USES",
+      "VALIDATES"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "process:mdm-operations",
+      "label": "MDM Operations",
+      "properties": {
+        "description": "Master Data Management operations process map"
+      },
+      "type": "Process"
+    },
+    {
+      "id": "system:workday",
+      "label": "Workday",
+      "properties": {},
+      "type": "System"
+    },
+    {
+      "id": "system:terp",
+      "label": "TERP",
+      "properties": {},
+      "type": "System"
+    },
+    {
+      "id": "system:mytime",
+      "label": "MyTime",
+      "properties": {},
+      "type": "System"
+    },
+    {
+      "id": "system:servicenow",
+      "label": "ServiceNow",
+      "properties": {},
+      "type": "System"
+    },
+    {
+      "id": "system:ad",
+      "label": "AD",
+      "properties": {},
+      "type": "System"
+    },
+    {
+      "id": "system:webadi",
+      "label": "WebADI",
+      "properties": {},
+      "type": "System"
+    },
+    {
+      "id": "system:email",
+      "label": "Email",
+      "properties": {},
+      "type": "System"
+    },
+    {
+      "id": "system:sql",
+      "label": "SQL",
+      "properties": {},
+      "type": "System"
+    },
+    {
+      "id": "object:employee",
+      "label": "Employee",
+      "properties": {
+        "confidence": 0.53,
+        "evidence_count": 1,
+        "keywords": [],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": [
+          "evidence:ticket:servicenow-request"
+        ]
+      },
+      "type": "Object"
+    },
+    {
+      "id": "object:assignment",
+      "label": "Assignment",
+      "properties": {
+        "confidence": 0.5,
+        "evidence_count": 0,
+        "keywords": [],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": []
+      },
+      "type": "Object"
+    },
+    {
+      "id": "object:company",
+      "label": "Company",
+      "properties": {
+        "confidence": 0.5,
+        "evidence_count": 0,
+        "keywords": [],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": []
+      },
+      "type": "Object"
+    },
+    {
+      "id": "object:calendar",
+      "label": "Calendar",
+      "properties": {
+        "confidence": 0.5,
+        "evidence_count": 0,
+        "keywords": [],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": []
+      },
+      "type": "Object"
+    },
+    {
+      "id": "object:absence",
+      "label": "Absence",
+      "properties": {
+        "confidence": 0.5,
+        "evidence_count": 0,
+        "keywords": [],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": []
+      },
+      "type": "Object"
+    },
+    {
+      "id": "object:access-responsibility",
+      "label": "Access Responsibility",
+      "properties": {
+        "confidence": 0.5,
+        "evidence_count": 0,
+        "keywords": [],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": []
+      },
+      "type": "Object"
+    },
+    {
+      "id": "object:buyer-setup",
+      "label": "Buyer Setup",
+      "properties": {
+        "confidence": 0.5,
+        "evidence_count": 0,
+        "keywords": [],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": []
+      },
+      "type": "Object"
+    },
+    {
+      "id": "object:position",
+      "label": "Position",
+      "properties": {
+        "confidence": 0.5,
+        "evidence_count": 0,
+        "keywords": [],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": []
+      },
+      "type": "Object"
+    },
+    {
+      "id": "object:exception-queue",
+      "label": "Exception Queue",
+      "properties": {
+        "confidence": 0.5,
+        "evidence_count": 3,
+        "keywords": [],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": [
+          "evidence:sql-script:employee-lifecycle-qc",
+          "evidence:sql-script:workday-terp-reconciliation",
+          "evidence:sql-script:access-responsibility-audit"
+        ]
+      },
+      "type": "Object"
+    },
+    {
+      "id": "evidence:document:mdm-sop",
+      "label": "MDM SOP",
+      "properties": {
+        "evidence_type": "Document",
+        "observed_at": "1970-01-01T00:00:00+00:00",
+        "source_id": "mdm-sop",
+        "text": ""
+      },
+      "type": "Evidence"
+    },
+    {
+      "id": "evidence:document:workflow-runbook",
+      "label": "Workflow Runbook",
+      "properties": {
+        "evidence_type": "Document",
+        "observed_at": "1970-01-01T00:00:00+00:00",
+        "source_id": "workflow-runbook",
+        "text": ""
+      },
+      "type": "Evidence"
+    },
+    {
+      "id": "evidence:document:sql-qc-checklist",
+      "label": "SQL QC Checklist",
+      "properties": {
+        "evidence_type": "Document",
+        "observed_at": "1970-01-01T00:00:00+00:00",
+        "source_id": "sql-qc-checklist",
+        "text": ""
+      },
+      "type": "Evidence"
+    },
+    {
+      "id": "evidence:document:exception-handling-guide",
+      "label": "Exception Handling Guide",
+      "properties": {
+        "evidence_type": "Document",
+        "observed_at": "1970-01-01T00:00:00+00:00",
+        "source_id": "exception-handling-guide",
+        "text": ""
+      },
+      "type": "Evidence"
+    },
+    {
+      "id": "screen:workday-worker-profile",
+      "label": "Workday Worker Profile",
+      "properties": {},
+      "type": "Screen"
+    },
+    {
+      "id": "screen:terp-employee-form",
+      "label": "TERP Employee Form",
+      "properties": {},
+      "type": "Screen"
+    },
+    {
+      "id": "screen:servicenow-ticket",
+      "label": "ServiceNow Ticket",
+      "properties": {},
+      "type": "Screen"
+    },
+    {
+      "id": "screen:mytime-calendar",
+      "label": "MyTime Calendar",
+      "properties": {},
+      "type": "Screen"
+    },
+    {
+      "id": "screen:webadi-upload",
+      "label": "WebADI Upload",
+      "properties": {},
+      "type": "Screen"
+    },
+    {
+      "id": "evidence:sql-script:employee-lifecycle-qc",
+      "label": "Employee Lifecycle QC",
+      "properties": {
+        "evidence_type": "SQL Script",
+        "observed_at": "1970-01-01T00:00:00+00:00",
+        "source_id": "employee-lifecycle-qc",
+        "text": ""
+      },
+      "type": "Evidence"
+    },
+    {
+      "id": "evidence:sql-script:workday-terp-reconciliation",
+      "label": "Workday TERP Reconciliation",
+      "properties": {
+        "evidence_type": "SQL Script",
+        "observed_at": "1970-01-01T00:00:00+00:00",
+        "source_id": "workday-terp-reconciliation",
+        "text": ""
+      },
+      "type": "Evidence"
+    },
+    {
+      "id": "evidence:sql-script:access-responsibility-audit",
+      "label": "Access Responsibility Audit",
+      "properties": {
+        "evidence_type": "SQL Script",
+        "observed_at": "1970-01-01T00:00:00+00:00",
+        "source_id": "access-responsibility-audit",
+        "text": ""
+      },
+      "type": "Evidence"
+    },
+    {
+      "id": "person:mdm-analyst",
+      "label": "MDM Analyst",
+      "properties": {},
+      "type": "Person"
+    },
+    {
+      "id": "person:data-steward",
+      "label": "Data Steward",
+      "properties": {},
+      "type": "Person"
+    },
+    {
+      "id": "person:hr-partner",
+      "label": "HR Partner",
+      "properties": {},
+      "type": "Person"
+    },
+    {
+      "id": "person:approver",
+      "label": "Approver",
+      "properties": {},
+      "type": "Person"
+    },
+    {
+      "id": "exception:manual-review",
+      "label": "Manual Review Exception",
+      "properties": {
+        "confidence": 0.5,
+        "evidence_count": 0,
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": []
+      },
+      "type": "Exception"
+    },
+    {
+      "id": "evidence:ticket:servicenow-request",
+      "label": "ServiceNow Request",
+      "properties": {
+        "evidence_type": "Ticket",
+        "observed_at": "2026-07-08T13:09:22.578734+00:00",
+        "source_id": "servicenow-request",
+        "text": ""
+      },
+      "type": "Evidence"
+    },
+    {
+      "id": "evidence:screenshot:source-evidence",
+      "label": "Source Evidence Screenshot",
+      "properties": {
+        "evidence_type": "Screenshot",
+        "observed_at": "2026-07-08T13:09:22.578833+00:00",
+        "source_id": "source-evidence",
+        "text": ""
+      },
+      "type": "Evidence"
+    },
+    {
+      "id": "evidence:email:mdm-inbox",
+      "label": "MDM Shared Inbox Email",
+      "properties": {
+        "evidence_type": "Email",
+        "observed_at": "2026-07-08T13:09:22.578865+00:00",
+        "source_id": "mdm-inbox",
+        "text": ""
+      },
+      "type": "Evidence"
+    },
+    {
+      "id": "evidence:note:manual-review",
+      "label": "Manual Review Note",
+      "properties": {
+        "evidence_type": "Note",
+        "observed_at": "2026-07-08T13:09:22.578892+00:00",
+        "source_id": "manual-review",
+        "text": "manual review exception"
+      },
+      "type": "Evidence"
+    },
+    {
+      "id": "workflow:employee-lifecycle",
+      "label": "Employee Lifecycle",
+      "properties": {
+        "confidence": 0.58,
+        "evidence_count": 2,
+        "keywords": [
+          "employee lifecycle",
+          "associate lifecycle",
+          "worker lifecycle",
+          "onboarding",
+          "offboarding"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": [
+          "evidence:ticket:servicenow-request",
+          "evidence:screenshot:source-evidence"
+        ]
+      },
+      "type": "Workflow"
+    },
+    {
+      "id": "rule:employee-lifecycle",
+      "label": "Employee Lifecycle Classification Rule",
+      "properties": {
+        "confidence": 0.5,
+        "evidence_count": 0,
+        "keywords": [
+          "employee lifecycle",
+          "associate lifecycle",
+          "worker lifecycle",
+          "onboarding",
+          "offboarding"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": []
+      },
+      "type": "Rule"
+    },
+    {
+      "id": "workflow:hiring",
+      "label": "Hiring",
+      "properties": {
+        "confidence": 0.58,
+        "evidence_count": 2,
+        "keywords": [
+          "hire",
+          "hiring",
+          "new employee",
+          "new hire",
+          "pre-hire",
+          "candidate",
+          "start date"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": [
+          "evidence:ticket:servicenow-request",
+          "evidence:screenshot:source-evidence"
+        ]
+      },
+      "type": "Workflow"
+    },
+    {
+      "id": "rule:hiring",
+      "label": "Hiring Classification Rule",
+      "properties": {
+        "confidence": 0.5,
+        "evidence_count": 0,
+        "keywords": [
+          "hire",
+          "hiring",
+          "new employee",
+          "new hire",
+          "pre-hire",
+          "candidate",
+          "start date"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": []
+      },
+      "type": "Rule"
+    },
+    {
+      "id": "workflow:assignment",
+      "label": "Assignment",
+      "properties": {
+        "confidence": 0.58,
+        "evidence_count": 2,
+        "keywords": [
+          "assignment",
+          "assign",
+          "reassignment",
+          "supervisor",
+          "manager",
+          "cost center",
+          "location assignment"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": [
+          "evidence:ticket:servicenow-request",
+          "evidence:screenshot:source-evidence"
+        ]
+      },
+      "type": "Workflow"
+    },
+    {
+      "id": "rule:assignment",
+      "label": "Assignment Classification Rule",
+      "properties": {
+        "confidence": 0.5,
+        "evidence_count": 0,
+        "keywords": [
+          "assignment",
+          "assign",
+          "reassignment",
+          "supervisor",
+          "manager",
+          "cost center",
+          "location assignment"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": []
+      },
+      "type": "Rule"
+    },
+    {
+      "id": "workflow:company-change",
+      "label": "Company Change",
+      "properties": {
+        "confidence": 0.58,
+        "evidence_count": 2,
+        "keywords": [
+          "company change",
+          "legal employer",
+          "company transfer",
+          "business unit",
+          "organization change"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": [
+          "evidence:ticket:servicenow-request",
+          "evidence:screenshot:source-evidence"
+        ]
+      },
+      "type": "Workflow"
+    },
+    {
+      "id": "rule:company-change",
+      "label": "Company Change Classification Rule",
+      "properties": {
+        "confidence": 0.5,
+        "evidence_count": 0,
+        "keywords": [
+          "company change",
+          "legal employer",
+          "company transfer",
+          "business unit",
+          "organization change"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": []
+      },
+      "type": "Rule"
+    },
+    {
+      "id": "workflow:calendar-change",
+      "label": "Calendar Change",
+      "properties": {
+        "confidence": 0.58,
+        "evidence_count": 2,
+        "keywords": [
+          "calendar change",
+          "work schedule",
+          "schedule change",
+          "calendar",
+          "shift pattern"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": [
+          "evidence:ticket:servicenow-request",
+          "evidence:screenshot:source-evidence"
+        ]
+      },
+      "type": "Workflow"
+    },
+    {
+      "id": "rule:calendar-change",
+      "label": "Calendar Change Classification Rule",
+      "properties": {
+        "confidence": 0.5,
+        "evidence_count": 0,
+        "keywords": [
+          "calendar change",
+          "work schedule",
+          "schedule change",
+          "calendar",
+          "shift pattern"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": []
+      },
+      "type": "Rule"
+    },
+    {
+      "id": "workflow:absence",
+      "label": "Absence",
+      "properties": {
+        "confidence": 0.58,
+        "evidence_count": 2,
+        "keywords": [
+          "absence",
+          "leave of absence",
+          "loa",
+          "pto",
+          "time off",
+          "mytime"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": [
+          "evidence:ticket:servicenow-request",
+          "evidence:screenshot:source-evidence"
+        ]
+      },
+      "type": "Workflow"
+    },
+    {
+      "id": "rule:absence",
+      "label": "Absence Classification Rule",
+      "properties": {
+        "confidence": 0.5,
+        "evidence_count": 0,
+        "keywords": [
+          "absence",
+          "leave of absence",
+          "loa",
+          "pto",
+          "time off",
+          "mytime"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": []
+      },
+      "type": "Rule"
+    },
+    {
+      "id": "workflow:suspension",
+      "label": "Suspension",
+      "properties": {
+        "confidence": 0.58,
+        "evidence_count": 2,
+        "keywords": [
+          "suspension",
+          "suspend",
+          "suspended",
+          "administrative leave"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": [
+          "evidence:ticket:servicenow-request",
+          "evidence:screenshot:source-evidence"
+        ]
+      },
+      "type": "Workflow"
+    },
+    {
+      "id": "rule:suspension",
+      "label": "Suspension Classification Rule",
+      "properties": {
+        "confidence": 0.5,
+        "evidence_count": 0,
+        "keywords": [
+          "suspension",
+          "suspend",
+          "suspended",
+          "administrative leave"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": []
+      },
+      "type": "Rule"
+    },
+    {
+      "id": "workflow:termination",
+      "label": "Termination",
+      "properties": {
+        "confidence": 0.58,
+        "evidence_count": 2,
+        "keywords": [
+          "termination",
+          "terminate",
+          "terminated",
+          "end employment",
+          "last day worked"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": [
+          "evidence:ticket:servicenow-request",
+          "evidence:screenshot:source-evidence"
+        ]
+      },
+      "type": "Workflow"
+    },
+    {
+      "id": "rule:termination",
+      "label": "Termination Classification Rule",
+      "properties": {
+        "confidence": 0.5,
+        "evidence_count": 0,
+        "keywords": [
+          "termination",
+          "terminate",
+          "terminated",
+          "end employment",
+          "last day worked"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": []
+      },
+      "type": "Rule"
+    },
+    {
+      "id": "workflow:access-responsibilities",
+      "label": "Access / Responsibilities",
+      "properties": {
+        "confidence": 0.58,
+        "evidence_count": 2,
+        "keywords": [
+          "access",
+          "responsibility",
+          "responsibilities",
+          "role",
+          "provision",
+          "deprovision",
+          "security group",
+          "active directory",
+          "ad"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": [
+          "evidence:ticket:servicenow-request",
+          "evidence:screenshot:source-evidence"
+        ]
+      },
+      "type": "Workflow"
+    },
+    {
+      "id": "rule:access-responsibilities",
+      "label": "Access / Responsibilities Classification Rule",
+      "properties": {
+        "confidence": 0.5,
+        "evidence_count": 0,
+        "keywords": [
+          "access",
+          "responsibility",
+          "responsibilities",
+          "role",
+          "provision",
+          "deprovision",
+          "security group",
+          "active directory",
+          "ad"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": []
+      },
+      "type": "Rule"
+    },
+    {
+      "id": "workflow:dma",
+      "label": "DMA",
+      "properties": {
+        "confidence": 0.58,
+        "evidence_count": 2,
+        "keywords": [
+          "dma",
+          "delegated maintenance",
+          "data maintenance",
+          "mass action"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": [
+          "evidence:ticket:servicenow-request",
+          "evidence:screenshot:source-evidence"
+        ]
+      },
+      "type": "Workflow"
+    },
+    {
+      "id": "rule:dma",
+      "label": "DMA Classification Rule",
+      "properties": {
+        "confidence": 0.5,
+        "evidence_count": 0,
+        "keywords": [
+          "dma",
+          "delegated maintenance",
+          "data maintenance",
+          "mass action"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": []
+      },
+      "type": "Rule"
+    },
+    {
+      "id": "workflow:buyer",
+      "label": "Buyer",
+      "properties": {
+        "confidence": 0.58,
+        "evidence_count": 2,
+        "keywords": [
+          "buyer",
+          "purchasing",
+          "procurement",
+          "buyer setup",
+          "buyer assignment"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": [
+          "evidence:ticket:servicenow-request",
+          "evidence:screenshot:source-evidence"
+        ]
+      },
+      "type": "Workflow"
+    },
+    {
+      "id": "rule:buyer",
+      "label": "Buyer Classification Rule",
+      "properties": {
+        "confidence": 0.5,
+        "evidence_count": 0,
+        "keywords": [
+          "buyer",
+          "purchasing",
+          "procurement",
+          "buyer setup",
+          "buyer assignment"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": []
+      },
+      "type": "Rule"
+    },
+    {
+      "id": "workflow:position",
+      "label": "Position",
+      "properties": {
+        "confidence": 0.58,
+        "evidence_count": 2,
+        "keywords": [
+          "position",
+          "position id",
+          "job code",
+          "job profile",
+          "vacant position"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": [
+          "evidence:ticket:servicenow-request",
+          "evidence:screenshot:source-evidence"
+        ]
+      },
+      "type": "Workflow"
+    },
+    {
+      "id": "rule:position",
+      "label": "Position Classification Rule",
+      "properties": {
+        "confidence": 0.5,
+        "evidence_count": 0,
+        "keywords": [
+          "position",
+          "position id",
+          "job code",
+          "job profile",
+          "vacant position"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": []
+      },
+      "type": "Rule"
+    },
+    {
+      "id": "workflow:webadi",
+      "label": "WebADI",
+      "properties": {
+        "confidence": 0.58,
+        "evidence_count": 2,
+        "keywords": [
+          "webadi",
+          "web adi",
+          "adi upload",
+          "spreadsheet upload",
+          "oracle upload"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": [
+          "evidence:ticket:servicenow-request",
+          "evidence:screenshot:source-evidence"
+        ]
+      },
+      "type": "Workflow"
+    },
+    {
+      "id": "rule:webadi",
+      "label": "WebADI Classification Rule",
+      "properties": {
+        "confidence": 0.5,
+        "evidence_count": 0,
+        "keywords": [
+          "webadi",
+          "web adi",
+          "adi upload",
+          "spreadsheet upload",
+          "oracle upload"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": []
+      },
+      "type": "Rule"
+    },
+    {
+      "id": "workflow:workday-vs-terp-mismatch",
+      "label": "Workday vs TERP Mismatch",
+      "properties": {
+        "confidence": 0.38,
+        "evidence_count": 3,
+        "keywords": [
+          "workday vs terp",
+          "terp mismatch",
+          "workday mismatch",
+          "data mismatch",
+          "wd mismatch",
+          "compare workday",
+          "compare terp"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": [
+          "evidence:ticket:servicenow-request",
+          "evidence:screenshot:source-evidence",
+          "evidence:note:manual-review"
+        ]
+      },
+      "type": "Workflow"
+    },
+    {
+      "id": "rule:workday-vs-terp-mismatch",
+      "label": "Workday vs TERP Mismatch Classification Rule",
+      "properties": {
+        "confidence": 0.5,
+        "evidence_count": 0,
+        "keywords": [
+          "workday vs terp",
+          "terp mismatch",
+          "workday mismatch",
+          "data mismatch",
+          "wd mismatch",
+          "compare workday",
+          "compare terp"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": []
+      },
+      "type": "Rule"
+    },
+    {
+      "id": "workflow:sql-qc",
+      "label": "SQL QC",
+      "properties": {
+        "confidence": 0.58,
+        "evidence_count": 2,
+        "keywords": [
+          "sql",
+          "select ",
+          "where ",
+          "join ",
+          "query",
+          "qc",
+          "quality check",
+          "data validation"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": [
+          "evidence:ticket:servicenow-request",
+          "evidence:screenshot:source-evidence"
+        ]
+      },
+      "type": "Workflow"
+    },
+    {
+      "id": "rule:sql-qc",
+      "label": "SQL QC Classification Rule",
+      "properties": {
+        "confidence": 0.5,
+        "evidence_count": 0,
+        "keywords": [
+          "sql",
+          "select ",
+          "where ",
+          "join ",
+          "query",
+          "qc",
+          "quality check",
+          "data validation"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": []
+      },
+      "type": "Rule"
+    },
+    {
+      "id": "workflow:email-processing",
+      "label": "Email Processing",
+      "properties": {
+        "confidence": 0.74,
+        "evidence_count": 3,
+        "keywords": [
+          "email",
+          "inbox",
+          "outlook",
+          "mailbox",
+          "distribution list",
+          "request received"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": [
+          "evidence:ticket:servicenow-request",
+          "evidence:screenshot:source-evidence",
+          "evidence:email:mdm-inbox"
+        ]
+      },
+      "type": "Workflow"
+    },
+    {
+      "id": "rule:email-processing",
+      "label": "Email Processing Classification Rule",
+      "properties": {
+        "confidence": 0.5,
+        "evidence_count": 0,
+        "keywords": [
+          "email",
+          "inbox",
+          "outlook",
+          "mailbox",
+          "distribution list",
+          "request received"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": []
+      },
+      "type": "Rule"
+    },
+    {
+      "id": "workflow:documentation",
+      "label": "Documentation",
+      "properties": {
+        "confidence": 0.74,
+        "evidence_count": 3,
+        "keywords": [
+          "documentation",
+          "sop",
+          "job aid",
+          "knowledge article",
+          "runbook",
+          "procedure"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": [
+          "evidence:ticket:servicenow-request",
+          "evidence:screenshot:source-evidence",
+          "evidence:document:workflow-runbook"
+        ]
+      },
+      "type": "Workflow"
+    },
+    {
+      "id": "rule:documentation",
+      "label": "Documentation Classification Rule",
+      "properties": {
+        "confidence": 0.5,
+        "evidence_count": 0,
+        "keywords": [
+          "documentation",
+          "sop",
+          "job aid",
+          "knowledge article",
+          "runbook",
+          "procedure"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": []
+      },
+      "type": "Rule"
+    },
+    {
+      "id": "workflow:exception",
+      "label": "Exception",
+      "properties": {
+        "confidence": 0.48,
+        "evidence_count": 3,
+        "keywords": [
+          "exception",
+          "error",
+          "failed",
+          "unable",
+          "manual review",
+          "fallback",
+          "reject"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": [
+          "evidence:ticket:servicenow-request",
+          "evidence:screenshot:source-evidence",
+          "evidence:note:manual-review"
+        ]
+      },
+      "type": "Workflow"
+    },
+    {
+      "id": "rule:exception",
+      "label": "Exception Classification Rule",
+      "properties": {
+        "confidence": 0.5,
+        "evidence_count": 0,
+        "keywords": [
+          "exception",
+          "error",
+          "failed",
+          "unable",
+          "manual review",
+          "fallback",
+          "reject"
+        ],
+        "last_updated": "1970-01-01T00:00:00+00:00",
+        "related_evidence": []
+      },
+      "type": "Rule"
+    }
+  ],
+  "relationships": [
+    {
+      "id": "system:workday-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "system:workday",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "system:terp-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "system:terp",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "system:mytime-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "system:mytime",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "system:servicenow-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "system:servicenow",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "system:ad-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "system:ad",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "system:webadi-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "system:webadi",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "system:email-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "system:email",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "system:sql-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "system:sql",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "object:employee-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "object:employee",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "object:assignment-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "object:assignment",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "object:company-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "object:company",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "object:calendar-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "object:calendar",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "object:absence-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "object:absence",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "object:access-responsibility-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "object:access-responsibility",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "object:buyer-setup-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "object:buyer-setup",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "object:position-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "object:position",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "object:exception-queue-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "object:exception-queue",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "evidence:document:mdm-sop-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "evidence:document:mdm-sop",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "evidence:document:workflow-runbook-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "evidence:document:workflow-runbook",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "evidence:document:sql-qc-checklist-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "evidence:document:sql-qc-checklist",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "evidence:document:exception-handling-guide-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "evidence:document:exception-handling-guide",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "screen:workday-worker-profile-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "screen:workday-worker-profile",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "screen:terp-employee-form-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "screen:terp-employee-form",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "screen:servicenow-ticket-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "screen:servicenow-ticket",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "screen:mytime-calendar-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "screen:mytime-calendar",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "screen:webadi-upload-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "screen:webadi-upload",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "evidence:sql-script:employee-lifecycle-qc-BELONGS_TO-system:sql",
+      "properties": {},
+      "source": "evidence:sql-script:employee-lifecycle-qc",
+      "target": "system:sql",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "evidence:sql-script:employee-lifecycle-qc-VALIDATES-object:exception-queue",
+      "properties": {},
+      "source": "evidence:sql-script:employee-lifecycle-qc",
+      "target": "object:exception-queue",
+      "type": "VALIDATES"
+    },
+    {
+      "id": "evidence:sql-script:workday-terp-reconciliation-BELONGS_TO-system:sql",
+      "properties": {},
+      "source": "evidence:sql-script:workday-terp-reconciliation",
+      "target": "system:sql",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "evidence:sql-script:workday-terp-reconciliation-VALIDATES-object:exception-queue",
+      "properties": {},
+      "source": "evidence:sql-script:workday-terp-reconciliation",
+      "target": "object:exception-queue",
+      "type": "VALIDATES"
+    },
+    {
+      "id": "evidence:sql-script:access-responsibility-audit-BELONGS_TO-system:sql",
+      "properties": {},
+      "source": "evidence:sql-script:access-responsibility-audit",
+      "target": "system:sql",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "evidence:sql-script:access-responsibility-audit-VALIDATES-object:exception-queue",
+      "properties": {},
+      "source": "evidence:sql-script:access-responsibility-audit",
+      "target": "object:exception-queue",
+      "type": "VALIDATES"
+    },
+    {
+      "id": "person:mdm-analyst-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "person:mdm-analyst",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "person:data-steward-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "person:data-steward",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "person:hr-partner-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "person:hr-partner",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "person:approver-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "person:approver",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "exception:manual-review-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "exception:manual-review",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "evidence:ticket:servicenow-request-CREATED_FROM-system:servicenow",
+      "properties": {},
+      "source": "evidence:ticket:servicenow-request",
+      "target": "system:servicenow",
+      "type": "CREATED_FROM"
+    },
+    {
+      "id": "evidence:screenshot:source-evidence-CREATED_FROM-evidence:ticket:servicenow-request",
+      "properties": {},
+      "source": "evidence:screenshot:source-evidence",
+      "target": "evidence:ticket:servicenow-request",
+      "type": "CREATED_FROM"
+    },
+    {
+      "id": "workflow:employee-lifecycle-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "workflow:employee-lifecycle",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "rule:employee-lifecycle-VALIDATES-workflow:employee-lifecycle",
+      "properties": {},
+      "source": "rule:employee-lifecycle",
+      "target": "workflow:employee-lifecycle",
+      "type": "VALIDATES"
+    },
+    {
+      "id": "evidence:ticket:servicenow-request-SUPPORTS-workflow:employee-lifecycle",
+      "properties": {},
+      "source": "evidence:ticket:servicenow-request",
+      "target": "workflow:employee-lifecycle",
+      "type": "SUPPORTS"
+    },
+    {
+      "id": "evidence:screenshot:source-evidence-EXAMPLE_OF-workflow:employee-lifecycle",
+      "properties": {},
+      "source": "evidence:screenshot:source-evidence",
+      "target": "workflow:employee-lifecycle",
+      "type": "EXAMPLE_OF"
+    },
+    {
+      "id": "workflow:employee-lifecycle-USES-system:workday",
+      "properties": {},
+      "source": "workflow:employee-lifecycle",
+      "target": "system:workday",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:employee-lifecycle-USES-system:terp",
+      "properties": {},
+      "source": "workflow:employee-lifecycle",
+      "target": "system:terp",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:employee-lifecycle-USES-system:servicenow",
+      "properties": {},
+      "source": "workflow:employee-lifecycle",
+      "target": "system:servicenow",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:employee-lifecycle-UPDATES-object:employee",
+      "properties": {},
+      "source": "workflow:employee-lifecycle",
+      "target": "object:employee",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:employee-lifecycle-DEPENDS_ON-evidence:document:workflow-runbook",
+      "properties": {},
+      "source": "workflow:employee-lifecycle",
+      "target": "evidence:document:workflow-runbook",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "id": "workflow:hiring-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "workflow:hiring",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "rule:hiring-VALIDATES-workflow:hiring",
+      "properties": {},
+      "source": "rule:hiring",
+      "target": "workflow:hiring",
+      "type": "VALIDATES"
+    },
+    {
+      "id": "evidence:ticket:servicenow-request-SUPPORTS-workflow:hiring",
+      "properties": {},
+      "source": "evidence:ticket:servicenow-request",
+      "target": "workflow:hiring",
+      "type": "SUPPORTS"
+    },
+    {
+      "id": "evidence:screenshot:source-evidence-EXAMPLE_OF-workflow:hiring",
+      "properties": {},
+      "source": "evidence:screenshot:source-evidence",
+      "target": "workflow:hiring",
+      "type": "EXAMPLE_OF"
+    },
+    {
+      "id": "workflow:hiring-USES-system:workday",
+      "properties": {},
+      "source": "workflow:hiring",
+      "target": "system:workday",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:hiring-USES-system:terp",
+      "properties": {},
+      "source": "workflow:hiring",
+      "target": "system:terp",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:hiring-USES-system:servicenow",
+      "properties": {},
+      "source": "workflow:hiring",
+      "target": "system:servicenow",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:hiring-UPDATES-object:employee",
+      "properties": {},
+      "source": "workflow:hiring",
+      "target": "object:employee",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:hiring-UPDATES-object:assignment",
+      "properties": {},
+      "source": "workflow:hiring",
+      "target": "object:assignment",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:hiring-DEPENDS_ON-evidence:document:workflow-runbook",
+      "properties": {},
+      "source": "workflow:hiring",
+      "target": "evidence:document:workflow-runbook",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "id": "workflow:assignment-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "workflow:assignment",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "rule:assignment-VALIDATES-workflow:assignment",
+      "properties": {},
+      "source": "rule:assignment",
+      "target": "workflow:assignment",
+      "type": "VALIDATES"
+    },
+    {
+      "id": "evidence:ticket:servicenow-request-SUPPORTS-workflow:assignment",
+      "properties": {},
+      "source": "evidence:ticket:servicenow-request",
+      "target": "workflow:assignment",
+      "type": "SUPPORTS"
+    },
+    {
+      "id": "evidence:screenshot:source-evidence-EXAMPLE_OF-workflow:assignment",
+      "properties": {},
+      "source": "evidence:screenshot:source-evidence",
+      "target": "workflow:assignment",
+      "type": "EXAMPLE_OF"
+    },
+    {
+      "id": "workflow:assignment-USES-system:workday",
+      "properties": {},
+      "source": "workflow:assignment",
+      "target": "system:workday",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:assignment-USES-system:terp",
+      "properties": {},
+      "source": "workflow:assignment",
+      "target": "system:terp",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:assignment-UPDATES-object:assignment",
+      "properties": {},
+      "source": "workflow:assignment",
+      "target": "object:assignment",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:assignment-UPDATES-object:position",
+      "properties": {},
+      "source": "workflow:assignment",
+      "target": "object:position",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:assignment-DEPENDS_ON-evidence:document:workflow-runbook",
+      "properties": {},
+      "source": "workflow:assignment",
+      "target": "evidence:document:workflow-runbook",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "id": "workflow:company-change-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "workflow:company-change",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "rule:company-change-VALIDATES-workflow:company-change",
+      "properties": {},
+      "source": "rule:company-change",
+      "target": "workflow:company-change",
+      "type": "VALIDATES"
+    },
+    {
+      "id": "evidence:ticket:servicenow-request-SUPPORTS-workflow:company-change",
+      "properties": {},
+      "source": "evidence:ticket:servicenow-request",
+      "target": "workflow:company-change",
+      "type": "SUPPORTS"
+    },
+    {
+      "id": "evidence:screenshot:source-evidence-EXAMPLE_OF-workflow:company-change",
+      "properties": {},
+      "source": "evidence:screenshot:source-evidence",
+      "target": "workflow:company-change",
+      "type": "EXAMPLE_OF"
+    },
+    {
+      "id": "workflow:company-change-USES-system:workday",
+      "properties": {},
+      "source": "workflow:company-change",
+      "target": "system:workday",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:company-change-USES-system:terp",
+      "properties": {},
+      "source": "workflow:company-change",
+      "target": "system:terp",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:company-change-UPDATES-object:company",
+      "properties": {},
+      "source": "workflow:company-change",
+      "target": "object:company",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:company-change-UPDATES-object:employee",
+      "properties": {},
+      "source": "workflow:company-change",
+      "target": "object:employee",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:company-change-DEPENDS_ON-evidence:document:workflow-runbook",
+      "properties": {},
+      "source": "workflow:company-change",
+      "target": "evidence:document:workflow-runbook",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "id": "workflow:calendar-change-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "workflow:calendar-change",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "rule:calendar-change-VALIDATES-workflow:calendar-change",
+      "properties": {},
+      "source": "rule:calendar-change",
+      "target": "workflow:calendar-change",
+      "type": "VALIDATES"
+    },
+    {
+      "id": "evidence:ticket:servicenow-request-SUPPORTS-workflow:calendar-change",
+      "properties": {},
+      "source": "evidence:ticket:servicenow-request",
+      "target": "workflow:calendar-change",
+      "type": "SUPPORTS"
+    },
+    {
+      "id": "evidence:screenshot:source-evidence-EXAMPLE_OF-workflow:calendar-change",
+      "properties": {},
+      "source": "evidence:screenshot:source-evidence",
+      "target": "workflow:calendar-change",
+      "type": "EXAMPLE_OF"
+    },
+    {
+      "id": "workflow:calendar-change-USES-system:workday",
+      "properties": {},
+      "source": "workflow:calendar-change",
+      "target": "system:workday",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:calendar-change-USES-system:mytime",
+      "properties": {},
+      "source": "workflow:calendar-change",
+      "target": "system:mytime",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:calendar-change-USES-system:terp",
+      "properties": {},
+      "source": "workflow:calendar-change",
+      "target": "system:terp",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:calendar-change-UPDATES-object:calendar",
+      "properties": {},
+      "source": "workflow:calendar-change",
+      "target": "object:calendar",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:calendar-change-UPDATES-object:assignment",
+      "properties": {},
+      "source": "workflow:calendar-change",
+      "target": "object:assignment",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:calendar-change-DEPENDS_ON-evidence:document:workflow-runbook",
+      "properties": {},
+      "source": "workflow:calendar-change",
+      "target": "evidence:document:workflow-runbook",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "id": "workflow:absence-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "workflow:absence",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "rule:absence-VALIDATES-workflow:absence",
+      "properties": {},
+      "source": "rule:absence",
+      "target": "workflow:absence",
+      "type": "VALIDATES"
+    },
+    {
+      "id": "evidence:ticket:servicenow-request-SUPPORTS-workflow:absence",
+      "properties": {},
+      "source": "evidence:ticket:servicenow-request",
+      "target": "workflow:absence",
+      "type": "SUPPORTS"
+    },
+    {
+      "id": "evidence:screenshot:source-evidence-EXAMPLE_OF-workflow:absence",
+      "properties": {},
+      "source": "evidence:screenshot:source-evidence",
+      "target": "workflow:absence",
+      "type": "EXAMPLE_OF"
+    },
+    {
+      "id": "workflow:absence-USES-system:workday",
+      "properties": {},
+      "source": "workflow:absence",
+      "target": "system:workday",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:absence-USES-system:mytime",
+      "properties": {},
+      "source": "workflow:absence",
+      "target": "system:mytime",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:absence-UPDATES-object:absence",
+      "properties": {},
+      "source": "workflow:absence",
+      "target": "object:absence",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:absence-UPDATES-object:employee",
+      "properties": {},
+      "source": "workflow:absence",
+      "target": "object:employee",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:absence-DEPENDS_ON-evidence:document:workflow-runbook",
+      "properties": {},
+      "source": "workflow:absence",
+      "target": "evidence:document:workflow-runbook",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "id": "workflow:suspension-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "workflow:suspension",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "rule:suspension-VALIDATES-workflow:suspension",
+      "properties": {},
+      "source": "rule:suspension",
+      "target": "workflow:suspension",
+      "type": "VALIDATES"
+    },
+    {
+      "id": "evidence:ticket:servicenow-request-SUPPORTS-workflow:suspension",
+      "properties": {},
+      "source": "evidence:ticket:servicenow-request",
+      "target": "workflow:suspension",
+      "type": "SUPPORTS"
+    },
+    {
+      "id": "evidence:screenshot:source-evidence-EXAMPLE_OF-workflow:suspension",
+      "properties": {},
+      "source": "evidence:screenshot:source-evidence",
+      "target": "workflow:suspension",
+      "type": "EXAMPLE_OF"
+    },
+    {
+      "id": "workflow:suspension-USES-system:workday",
+      "properties": {},
+      "source": "workflow:suspension",
+      "target": "system:workday",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:suspension-USES-system:ad",
+      "properties": {},
+      "source": "workflow:suspension",
+      "target": "system:ad",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:suspension-USES-system:servicenow",
+      "properties": {},
+      "source": "workflow:suspension",
+      "target": "system:servicenow",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:suspension-UPDATES-object:employee",
+      "properties": {},
+      "source": "workflow:suspension",
+      "target": "object:employee",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:suspension-UPDATES-object:access-responsibility",
+      "properties": {},
+      "source": "workflow:suspension",
+      "target": "object:access-responsibility",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:suspension-DEPENDS_ON-evidence:document:workflow-runbook",
+      "properties": {},
+      "source": "workflow:suspension",
+      "target": "evidence:document:workflow-runbook",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "id": "workflow:termination-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "workflow:termination",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "rule:termination-VALIDATES-workflow:termination",
+      "properties": {},
+      "source": "rule:termination",
+      "target": "workflow:termination",
+      "type": "VALIDATES"
+    },
+    {
+      "id": "evidence:ticket:servicenow-request-SUPPORTS-workflow:termination",
+      "properties": {},
+      "source": "evidence:ticket:servicenow-request",
+      "target": "workflow:termination",
+      "type": "SUPPORTS"
+    },
+    {
+      "id": "evidence:screenshot:source-evidence-EXAMPLE_OF-workflow:termination",
+      "properties": {},
+      "source": "evidence:screenshot:source-evidence",
+      "target": "workflow:termination",
+      "type": "EXAMPLE_OF"
+    },
+    {
+      "id": "workflow:termination-USES-system:workday",
+      "properties": {},
+      "source": "workflow:termination",
+      "target": "system:workday",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:termination-USES-system:terp",
+      "properties": {},
+      "source": "workflow:termination",
+      "target": "system:terp",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:termination-USES-system:ad",
+      "properties": {},
+      "source": "workflow:termination",
+      "target": "system:ad",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:termination-USES-system:servicenow",
+      "properties": {},
+      "source": "workflow:termination",
+      "target": "system:servicenow",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:termination-UPDATES-object:employee",
+      "properties": {},
+      "source": "workflow:termination",
+      "target": "object:employee",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:termination-UPDATES-object:access-responsibility",
+      "properties": {},
+      "source": "workflow:termination",
+      "target": "object:access-responsibility",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:termination-DEPENDS_ON-evidence:document:workflow-runbook",
+      "properties": {},
+      "source": "workflow:termination",
+      "target": "evidence:document:workflow-runbook",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "id": "workflow:access-responsibilities-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "workflow:access-responsibilities",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "rule:access-responsibilities-VALIDATES-workflow:access-responsibilities",
+      "properties": {},
+      "source": "rule:access-responsibilities",
+      "target": "workflow:access-responsibilities",
+      "type": "VALIDATES"
+    },
+    {
+      "id": "evidence:ticket:servicenow-request-SUPPORTS-workflow:access-responsibilities",
+      "properties": {},
+      "source": "evidence:ticket:servicenow-request",
+      "target": "workflow:access-responsibilities",
+      "type": "SUPPORTS"
+    },
+    {
+      "id": "evidence:screenshot:source-evidence-EXAMPLE_OF-workflow:access-responsibilities",
+      "properties": {},
+      "source": "evidence:screenshot:source-evidence",
+      "target": "workflow:access-responsibilities",
+      "type": "EXAMPLE_OF"
+    },
+    {
+      "id": "workflow:access-responsibilities-USES-system:terp",
+      "properties": {},
+      "source": "workflow:access-responsibilities",
+      "target": "system:terp",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:access-responsibilities-USES-system:ad",
+      "properties": {},
+      "source": "workflow:access-responsibilities",
+      "target": "system:ad",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:access-responsibilities-USES-system:servicenow",
+      "properties": {},
+      "source": "workflow:access-responsibilities",
+      "target": "system:servicenow",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:access-responsibilities-UPDATES-object:access-responsibility",
+      "properties": {},
+      "source": "workflow:access-responsibilities",
+      "target": "object:access-responsibility",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:access-responsibilities-UPDATES-object:employee",
+      "properties": {},
+      "source": "workflow:access-responsibilities",
+      "target": "object:employee",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:access-responsibilities-DEPENDS_ON-evidence:document:workflow-runbook",
+      "properties": {},
+      "source": "workflow:access-responsibilities",
+      "target": "evidence:document:workflow-runbook",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "id": "workflow:dma-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "workflow:dma",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "rule:dma-VALIDATES-workflow:dma",
+      "properties": {},
+      "source": "rule:dma",
+      "target": "workflow:dma",
+      "type": "VALIDATES"
+    },
+    {
+      "id": "evidence:ticket:servicenow-request-SUPPORTS-workflow:dma",
+      "properties": {},
+      "source": "evidence:ticket:servicenow-request",
+      "target": "workflow:dma",
+      "type": "SUPPORTS"
+    },
+    {
+      "id": "evidence:screenshot:source-evidence-EXAMPLE_OF-workflow:dma",
+      "properties": {},
+      "source": "evidence:screenshot:source-evidence",
+      "target": "workflow:dma",
+      "type": "EXAMPLE_OF"
+    },
+    {
+      "id": "workflow:dma-USES-system:terp",
+      "properties": {},
+      "source": "workflow:dma",
+      "target": "system:terp",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:dma-USES-system:servicenow",
+      "properties": {},
+      "source": "workflow:dma",
+      "target": "system:servicenow",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:dma-UPDATES-object:employee",
+      "properties": {},
+      "source": "workflow:dma",
+      "target": "object:employee",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:dma-UPDATES-object:assignment",
+      "properties": {},
+      "source": "workflow:dma",
+      "target": "object:assignment",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:dma-DEPENDS_ON-evidence:document:workflow-runbook",
+      "properties": {},
+      "source": "workflow:dma",
+      "target": "evidence:document:workflow-runbook",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "id": "workflow:buyer-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "workflow:buyer",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "rule:buyer-VALIDATES-workflow:buyer",
+      "properties": {},
+      "source": "rule:buyer",
+      "target": "workflow:buyer",
+      "type": "VALIDATES"
+    },
+    {
+      "id": "evidence:ticket:servicenow-request-SUPPORTS-workflow:buyer",
+      "properties": {},
+      "source": "evidence:ticket:servicenow-request",
+      "target": "workflow:buyer",
+      "type": "SUPPORTS"
+    },
+    {
+      "id": "evidence:screenshot:source-evidence-EXAMPLE_OF-workflow:buyer",
+      "properties": {},
+      "source": "evidence:screenshot:source-evidence",
+      "target": "workflow:buyer",
+      "type": "EXAMPLE_OF"
+    },
+    {
+      "id": "workflow:buyer-USES-system:terp",
+      "properties": {},
+      "source": "workflow:buyer",
+      "target": "system:terp",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:buyer-USES-system:webadi",
+      "properties": {},
+      "source": "workflow:buyer",
+      "target": "system:webadi",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:buyer-UPDATES-object:buyer-setup",
+      "properties": {},
+      "source": "workflow:buyer",
+      "target": "object:buyer-setup",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:buyer-UPDATES-object:employee",
+      "properties": {},
+      "source": "workflow:buyer",
+      "target": "object:employee",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:buyer-DEPENDS_ON-evidence:document:workflow-runbook",
+      "properties": {},
+      "source": "workflow:buyer",
+      "target": "evidence:document:workflow-runbook",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "id": "workflow:position-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "workflow:position",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "rule:position-VALIDATES-workflow:position",
+      "properties": {},
+      "source": "rule:position",
+      "target": "workflow:position",
+      "type": "VALIDATES"
+    },
+    {
+      "id": "evidence:ticket:servicenow-request-SUPPORTS-workflow:position",
+      "properties": {},
+      "source": "evidence:ticket:servicenow-request",
+      "target": "workflow:position",
+      "type": "SUPPORTS"
+    },
+    {
+      "id": "evidence:screenshot:source-evidence-EXAMPLE_OF-workflow:position",
+      "properties": {},
+      "source": "evidence:screenshot:source-evidence",
+      "target": "workflow:position",
+      "type": "EXAMPLE_OF"
+    },
+    {
+      "id": "workflow:position-USES-system:workday",
+      "properties": {},
+      "source": "workflow:position",
+      "target": "system:workday",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:position-USES-system:terp",
+      "properties": {},
+      "source": "workflow:position",
+      "target": "system:terp",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:position-UPDATES-object:position",
+      "properties": {},
+      "source": "workflow:position",
+      "target": "object:position",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:position-DEPENDS_ON-evidence:document:workflow-runbook",
+      "properties": {},
+      "source": "workflow:position",
+      "target": "evidence:document:workflow-runbook",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "id": "workflow:webadi-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "workflow:webadi",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "rule:webadi-VALIDATES-workflow:webadi",
+      "properties": {},
+      "source": "rule:webadi",
+      "target": "workflow:webadi",
+      "type": "VALIDATES"
+    },
+    {
+      "id": "evidence:ticket:servicenow-request-SUPPORTS-workflow:webadi",
+      "properties": {},
+      "source": "evidence:ticket:servicenow-request",
+      "target": "workflow:webadi",
+      "type": "SUPPORTS"
+    },
+    {
+      "id": "evidence:screenshot:source-evidence-EXAMPLE_OF-workflow:webadi",
+      "properties": {},
+      "source": "evidence:screenshot:source-evidence",
+      "target": "workflow:webadi",
+      "type": "EXAMPLE_OF"
+    },
+    {
+      "id": "workflow:webadi-USES-system:webadi",
+      "properties": {},
+      "source": "workflow:webadi",
+      "target": "system:webadi",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:webadi-USES-system:terp",
+      "properties": {},
+      "source": "workflow:webadi",
+      "target": "system:terp",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:webadi-UPDATES-object:employee",
+      "properties": {},
+      "source": "workflow:webadi",
+      "target": "object:employee",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:webadi-UPDATES-object:assignment",
+      "properties": {},
+      "source": "workflow:webadi",
+      "target": "object:assignment",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:webadi-UPDATES-object:buyer-setup",
+      "properties": {},
+      "source": "workflow:webadi",
+      "target": "object:buyer-setup",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:webadi-DEPENDS_ON-evidence:document:workflow-runbook",
+      "properties": {},
+      "source": "workflow:webadi",
+      "target": "evidence:document:workflow-runbook",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "id": "workflow:workday-vs-terp-mismatch-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "workflow:workday-vs-terp-mismatch",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "rule:workday-vs-terp-mismatch-VALIDATES-workflow:workday-vs-terp-mismatch",
+      "properties": {},
+      "source": "rule:workday-vs-terp-mismatch",
+      "target": "workflow:workday-vs-terp-mismatch",
+      "type": "VALIDATES"
+    },
+    {
+      "id": "evidence:ticket:servicenow-request-SUPPORTS-workflow:workday-vs-terp-mismatch",
+      "properties": {},
+      "source": "evidence:ticket:servicenow-request",
+      "target": "workflow:workday-vs-terp-mismatch",
+      "type": "SUPPORTS"
+    },
+    {
+      "id": "evidence:screenshot:source-evidence-EXAMPLE_OF-workflow:workday-vs-terp-mismatch",
+      "properties": {},
+      "source": "evidence:screenshot:source-evidence",
+      "target": "workflow:workday-vs-terp-mismatch",
+      "type": "EXAMPLE_OF"
+    },
+    {
+      "id": "workflow:workday-vs-terp-mismatch-USES-system:workday",
+      "properties": {},
+      "source": "workflow:workday-vs-terp-mismatch",
+      "target": "system:workday",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:workday-vs-terp-mismatch-USES-system:terp",
+      "properties": {},
+      "source": "workflow:workday-vs-terp-mismatch",
+      "target": "system:terp",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:workday-vs-terp-mismatch-USES-system:sql",
+      "properties": {},
+      "source": "workflow:workday-vs-terp-mismatch",
+      "target": "system:sql",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:workday-vs-terp-mismatch-USES-system:servicenow",
+      "properties": {},
+      "source": "workflow:workday-vs-terp-mismatch",
+      "target": "system:servicenow",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:workday-vs-terp-mismatch-UPDATES-object:employee",
+      "properties": {},
+      "source": "workflow:workday-vs-terp-mismatch",
+      "target": "object:employee",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:workday-vs-terp-mismatch-UPDATES-object:assignment",
+      "properties": {},
+      "source": "workflow:workday-vs-terp-mismatch",
+      "target": "object:assignment",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:workday-vs-terp-mismatch-UPDATES-object:exception-queue",
+      "properties": {},
+      "source": "workflow:workday-vs-terp-mismatch",
+      "target": "object:exception-queue",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:workday-vs-terp-mismatch-DEPENDS_ON-evidence:sql-script:workday-terp-reconciliation",
+      "properties": {},
+      "source": "workflow:workday-vs-terp-mismatch",
+      "target": "evidence:sql-script:workday-terp-reconciliation",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "id": "workflow:workday-vs-terp-mismatch-DEPENDS_ON-evidence:document:workflow-runbook",
+      "properties": {},
+      "source": "workflow:workday-vs-terp-mismatch",
+      "target": "evidence:document:workflow-runbook",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "id": "workflow:sql-qc-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "workflow:sql-qc",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "rule:sql-qc-VALIDATES-workflow:sql-qc",
+      "properties": {},
+      "source": "rule:sql-qc",
+      "target": "workflow:sql-qc",
+      "type": "VALIDATES"
+    },
+    {
+      "id": "evidence:ticket:servicenow-request-SUPPORTS-workflow:sql-qc",
+      "properties": {},
+      "source": "evidence:ticket:servicenow-request",
+      "target": "workflow:sql-qc",
+      "type": "SUPPORTS"
+    },
+    {
+      "id": "evidence:screenshot:source-evidence-EXAMPLE_OF-workflow:sql-qc",
+      "properties": {},
+      "source": "evidence:screenshot:source-evidence",
+      "target": "workflow:sql-qc",
+      "type": "EXAMPLE_OF"
+    },
+    {
+      "id": "workflow:sql-qc-USES-system:sql",
+      "properties": {},
+      "source": "workflow:sql-qc",
+      "target": "system:sql",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:sql-qc-USES-system:terp",
+      "properties": {},
+      "source": "workflow:sql-qc",
+      "target": "system:terp",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:sql-qc-USES-system:workday",
+      "properties": {},
+      "source": "workflow:sql-qc",
+      "target": "system:workday",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:sql-qc-UPDATES-object:employee",
+      "properties": {},
+      "source": "workflow:sql-qc",
+      "target": "object:employee",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:sql-qc-UPDATES-object:assignment",
+      "properties": {},
+      "source": "workflow:sql-qc",
+      "target": "object:assignment",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:sql-qc-UPDATES-object:exception-queue",
+      "properties": {},
+      "source": "workflow:sql-qc",
+      "target": "object:exception-queue",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:sql-qc-DEPENDS_ON-evidence:sql-script:workday-terp-reconciliation",
+      "properties": {},
+      "source": "workflow:sql-qc",
+      "target": "evidence:sql-script:workday-terp-reconciliation",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "id": "workflow:sql-qc-DEPENDS_ON-evidence:document:workflow-runbook",
+      "properties": {},
+      "source": "workflow:sql-qc",
+      "target": "evidence:document:workflow-runbook",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "id": "workflow:email-processing-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "workflow:email-processing",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "rule:email-processing-VALIDATES-workflow:email-processing",
+      "properties": {},
+      "source": "rule:email-processing",
+      "target": "workflow:email-processing",
+      "type": "VALIDATES"
+    },
+    {
+      "id": "evidence:ticket:servicenow-request-SUPPORTS-workflow:email-processing",
+      "properties": {},
+      "source": "evidence:ticket:servicenow-request",
+      "target": "workflow:email-processing",
+      "type": "SUPPORTS"
+    },
+    {
+      "id": "evidence:screenshot:source-evidence-EXAMPLE_OF-workflow:email-processing",
+      "properties": {},
+      "source": "evidence:screenshot:source-evidence",
+      "target": "workflow:email-processing",
+      "type": "EXAMPLE_OF"
+    },
+    {
+      "id": "workflow:email-processing-USES-system:email",
+      "properties": {},
+      "source": "workflow:email-processing",
+      "target": "system:email",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:email-processing-USES-system:servicenow",
+      "properties": {},
+      "source": "workflow:email-processing",
+      "target": "system:servicenow",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:email-processing-UPDATES-object:exception-queue",
+      "properties": {},
+      "source": "workflow:email-processing",
+      "target": "object:exception-queue",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:email-processing-DEPENDS_ON-evidence:document:workflow-runbook",
+      "properties": {},
+      "source": "workflow:email-processing",
+      "target": "evidence:document:workflow-runbook",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "id": "workflow:documentation-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "workflow:documentation",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "rule:documentation-VALIDATES-workflow:documentation",
+      "properties": {},
+      "source": "rule:documentation",
+      "target": "workflow:documentation",
+      "type": "VALIDATES"
+    },
+    {
+      "id": "evidence:ticket:servicenow-request-SUPPORTS-workflow:documentation",
+      "properties": {},
+      "source": "evidence:ticket:servicenow-request",
+      "target": "workflow:documentation",
+      "type": "SUPPORTS"
+    },
+    {
+      "id": "evidence:screenshot:source-evidence-EXAMPLE_OF-workflow:documentation",
+      "properties": {},
+      "source": "evidence:screenshot:source-evidence",
+      "target": "workflow:documentation",
+      "type": "EXAMPLE_OF"
+    },
+    {
+      "id": "workflow:documentation-USES-system:email",
+      "properties": {},
+      "source": "workflow:documentation",
+      "target": "system:email",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:documentation-USES-system:servicenow",
+      "properties": {},
+      "source": "workflow:documentation",
+      "target": "system:servicenow",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:documentation-UPDATES-object:exception-queue",
+      "properties": {},
+      "source": "workflow:documentation",
+      "target": "object:exception-queue",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:documentation-DEPENDS_ON-evidence:document:exception-handling-guide",
+      "properties": {},
+      "source": "workflow:documentation",
+      "target": "evidence:document:exception-handling-guide",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "id": "workflow:exception-BELONGS_TO-process:mdm-operations",
+      "properties": {},
+      "source": "workflow:exception",
+      "target": "process:mdm-operations",
+      "type": "BELONGS_TO"
+    },
+    {
+      "id": "rule:exception-VALIDATES-workflow:exception",
+      "properties": {},
+      "source": "rule:exception",
+      "target": "workflow:exception",
+      "type": "VALIDATES"
+    },
+    {
+      "id": "evidence:ticket:servicenow-request-SUPPORTS-workflow:exception",
+      "properties": {},
+      "source": "evidence:ticket:servicenow-request",
+      "target": "workflow:exception",
+      "type": "SUPPORTS"
+    },
+    {
+      "id": "evidence:screenshot:source-evidence-EXAMPLE_OF-workflow:exception",
+      "properties": {},
+      "source": "evidence:screenshot:source-evidence",
+      "target": "workflow:exception",
+      "type": "EXAMPLE_OF"
+    },
+    {
+      "id": "workflow:exception-USES-system:servicenow",
+      "properties": {},
+      "source": "workflow:exception",
+      "target": "system:servicenow",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:exception-USES-system:email",
+      "properties": {},
+      "source": "workflow:exception",
+      "target": "system:email",
+      "type": "USES"
+    },
+    {
+      "id": "workflow:exception-UPDATES-object:exception-queue",
+      "properties": {},
+      "source": "workflow:exception",
+      "target": "object:exception-queue",
+      "type": "UPDATES"
+    },
+    {
+      "id": "workflow:exception-DEPENDS_ON-evidence:document:exception-handling-guide",
+      "properties": {},
+      "source": "workflow:exception",
+      "target": "evidence:document:exception-handling-guide",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "id": "screen:workday-worker-profile-SHOWS-system:workday",
+      "properties": {},
+      "source": "screen:workday-worker-profile",
+      "target": "system:workday",
+      "type": "SHOWS"
+    },
+    {
+      "id": "screen:terp-employee-form-SHOWS-system:terp",
+      "properties": {},
+      "source": "screen:terp-employee-form",
+      "target": "system:terp",
+      "type": "SHOWS"
+    },
+    {
+      "id": "screen:servicenow-ticket-SHOWS-system:servicenow",
+      "properties": {},
+      "source": "screen:servicenow-ticket",
+      "target": "system:servicenow",
+      "type": "SHOWS"
+    },
+    {
+      "id": "screen:mytime-calendar-SHOWS-system:mytime",
+      "properties": {},
+      "source": "screen:mytime-calendar",
+      "target": "system:mytime",
+      "type": "SHOWS"
+    },
+    {
+      "id": "screen:webadi-upload-SHOWS-system:webadi",
+      "properties": {},
+      "source": "screen:webadi-upload",
+      "target": "system:webadi",
+      "type": "SHOWS"
+    },
+    {
+      "id": "evidence:screenshot:source-evidence-SHOWS-screen:servicenow-ticket",
+      "properties": {},
+      "source": "evidence:screenshot:source-evidence",
+      "target": "screen:servicenow-ticket",
+      "type": "SHOWS"
+    },
+    {
+      "id": "exception:manual-review-RELATED_TO-workflow:exception",
+      "properties": {},
+      "source": "exception:manual-review",
+      "target": "workflow:exception",
+      "type": "RELATED_TO"
+    },
+    {
+      "id": "evidence:email:mdm-inbox-CONFIRMS-workflow:email-processing",
+      "properties": {},
+      "source": "evidence:email:mdm-inbox",
+      "target": "workflow:email-processing",
+      "type": "CONFIRMS"
+    },
+    {
+      "id": "evidence:document:workflow-runbook-IMPLEMENTS-workflow:documentation",
+      "properties": {},
+      "source": "evidence:document:workflow-runbook",
+      "target": "workflow:documentation",
+      "type": "IMPLEMENTS"
+    },
+    {
+      "id": "evidence:note:manual-review-EXCEPTION_FOR-workflow:exception",
+      "properties": {},
+      "source": "evidence:note:manual-review",
+      "target": "workflow:exception",
+      "type": "EXCEPTION_FOR"
+    },
+    {
+      "id": "evidence:ticket:servicenow-request-CHANGES-object:employee",
+      "properties": {},
+      "source": "evidence:ticket:servicenow-request",
+      "target": "object:employee",
+      "type": "CHANGES"
+    },
+    {
+      "id": "evidence:note:manual-review-CONTRADICTS-workflow:workday-vs-terp-mismatch",
+      "properties": {},
+      "source": "evidence:note:manual-review",
+      "target": "workflow:workday-vs-terp-mismatch",
+      "type": "CONTRADICTS"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+[project]
+name = "mdm-ops-brain"
+version = "0.1.0"
+description = "Local MVP evidence ingestion pipeline for Master Data Management operations workflows"
+requires-python = ">=3.10"
+dependencies = [
+  "pillow>=10.0.0",
+  "pytesseract>=0.3.10",
+]
+
+[project.optional-dependencies]
+watch = ["watchdog>=4.0.0"]
+
+[project.scripts]
+mdm-ops-brain = "mdm_ops_brain.cli:main"
+mdm-ops-graph = "mdm_ops_brain.graph_cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
